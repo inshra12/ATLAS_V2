@@ -1,0 +1,4 @@
+Architecture,Feature_used_for_tuning,learning_rate,weight_decay,Validation_Fmax,epochs_trained
+CNN1D,PES,0.0001,1e-05,0.4606528010558544,100
+MLP,PES,0.0003,0.0001,0.502765108196905,100
+ResFFN,PES,0.0001,1e-05,0.514618788745353,100

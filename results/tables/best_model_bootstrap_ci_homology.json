@@ -1,0 +1,10 @@
+{
+  "point_estimate": 0.47741721109818586,
+  "CI95_low": 0.44956206469140375,
+  "CI95_high": 0.5059412099580549,
+  "n_resamples": 1000,
+  "threshold_selected_on_validation": 0.47000000000000003,
+  "Architecture": "MLP",
+  "Feature": "PES",
+  "seed": 42
+}
